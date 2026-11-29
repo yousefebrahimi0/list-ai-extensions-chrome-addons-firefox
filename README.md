@@ -88,6 +88,7 @@ See [the audit notes](AUDIT_2026-11-23.md) for removal decisions, newly approved
 | SciSpace | AI research-paper explanations, summaries and paper Q&A. **Privacy:** verify research-document handling and requested browser permissions. | [Chrome][new-scispace-chrome] | — |
 | LAITA | Local AI rewriting and proofreading using Ollama. **Privacy:** local processing can reduce external sharing, but publisher and permissions still need review. | [Chrome][new-laita-chrome] | [Firefox][new-laita-firefox] |
 | NotebookLM Web Importer (third-party) | Import webpages and videos into NotebookLM. **HIGHER PRIVACY RISK:** unofficial Google-related extension; check publisher and access before installing. | [Chrome][new-notebooklmwebimporterthirdparty-chrome] | — |
+| Off Grid AI browser extension | Chat with and summarize web pages and run browser tasks using models that run locally in the Off Grid AI Desktop app. Closed source; free to install, needs Off Grid AI Desktop Pro (paid). **Privacy:** no site access at install; page access is per tab or granted per site at runtime. The Chrome build requests the debugger permission for browser tasks. | [Chrome][new-offgridai-chrome] | [Firefox][new-offgridai-firefox] |
 
 
 ## Contributing
@@ -220,3 +221,5 @@ Twitter Badge
 [new-laita-chrome]:https://chromewebstore.google.com/detail/laita-local-ai-text-assis/kkonkblgjafnampabmfflabkdkggpnjn
 [new-laita-firefox]:https://addons.mozilla.org/en-US/firefox/addon/laita/
 [new-notebooklmwebimporterthirdparty-chrome]:https://chromewebstore.google.com/detail/notebooklm-web-importer/ijdefdijdmghafocfmmdojfghnpelnfn
+[new-offgridai-chrome]:https://chromewebstore.google.com/detail/off-grid-ai/mohdjadebdkpineabaglhbeepcehahkd
+[new-offgridai-firefox]:https://addons.mozilla.org/en-US/firefox/addon/off-grid-ai/
