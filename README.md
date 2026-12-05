@@ -81,6 +81,7 @@ See [the audit notes](AUDIT_2026-11-23.md) for removal decisions, newly approved
 | YouChoose.AI | Gain control back on your content recommendations on YouTube. See recommendations provided by content creators. Analyze YouTube's algorithm, and help us expose shadow-banning. | — | [Firefox][YouChoose.AI] |
 | Search Engine 2.0: Display ChatGPT with AI Images | Display AI-generated responses with Google search results and generate your AI-generated images on Google Images. | — | [Firefox][Search Engine 2.0] |
 | Page Assist | Open-source AI assistant for chatting with web pages and documents using local models such as Ollama. **Privacy:** browser-wide page access may be requested. | [Chrome][new-pageassist-chrome] | [Firefox][new-pageassist-firefox] |
+| Web2MD | Converts webpages into clean Markdown for ChatGPT, Claude and Obsidian by stripping ads and menus. Chrome and Firefox. **Privacy:** review host-permissions and whether page content leaves the device. | [Chrome][web2md-chrome] | [Firefox][web2md-firefox] |
 | ChatGPTBox | Open-source browser AI sidebar with page summaries, selected-text actions and multi-provider chat. **Privacy:** broad page and tab access; review permissions. | [Chrome][new-chatgptbox-chrome] | [Firefox][new-chatgptbox-firefox] |
 | DeepL | AI-assisted translation, writing improvements and webpage translation. **Privacy:** avoid submitting sensitive text without checking data-handling terms. | — | [Firefox][new-deepl-firefox] |
 | LanguageTool | Multilingual grammar, spelling, tone and style suggestions. **Privacy:** text may be processed remotely and the extension requests broad website access. | [Chrome][new-languagetool-chrome] | [Firefox][new-languagetool-firefox] |
@@ -223,3 +224,6 @@ Twitter Badge
 [new-notebooklmwebimporterthirdparty-chrome]:https://chromewebstore.google.com/detail/notebooklm-web-importer/ijdefdijdmghafocfmmdojfghnpelnfn
 [new-offgridai-chrome]:https://chromewebstore.google.com/detail/off-grid-ai/mohdjadebdkpineabaglhbeepcehahkd
 [new-offgridai-firefox]:https://addons.mozilla.org/en-US/firefox/addon/off-grid-ai/
+[web2md-chrome]: https://chromewebstore.google.com/detail/web2md-web-to-markdown/ijmgpkkfgpijifldbjafjiapehppcbcn
+[web2md-firefox]: https://addons.mozilla.org/en-US/firefox/addon/web2md-web-to-markdown/
+
